@@ -1,4 +1,4 @@
-過去に作成したゲームを纏めて紹介します。
+このページでは、過去に作成したゲームの概要と制作経緯を纏めて紹介しています。
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/97fb4f5f-ce1d-4ae1-bf6a-32a19a087c30
 
