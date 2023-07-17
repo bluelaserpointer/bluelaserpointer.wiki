@@ -1,12 +1,26 @@
-このページでは、過去に作成したゲームの概要と制作経緯を纏めて紹介しています。
+このページでは、過去に作成したプロジェクトやゲームの制作経緯を紹介しています。
+
+# 学校課題など
+## MediaPipe デジタルツイン　Hands & FaceMesh
+
+![hands1](https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/da15a629-6c61-40d2-a34d-2b18ae1df8cb)
+![hands4](https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/2de4fd1b-7929-4b7d-a293-bc8911ae67f9)
+
+MediaPipeはGoogleが開発した単眼カメラ向けのモーションキャプチャーに使用できるツールで、スマートフォンやパソコンの内蔵カメラでもリアルタイムのモーションキャプチャーが実現できるのが特徴です。
+大学本科生卒業論文にて手のトラッキング及びバーチャルワールド内の物体操作（掴む、投げる）を研究し、
+同校院生一年目にて顔のトラッキングと注目画面座標の予想（幾何学的とマシンラーニング（CNN）の両方のアプローチで実験）も研究しました。
+
+https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/be1fa915-6102-4aa9-9d3f-58376f87648b
+
+# ゲーム
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/97fb4f5f-ce1d-4ae1-bf6a-32a19a087c30
 
-# [BreakScope](https://github.com/bluelaserpointer/BreakScope)
+## [BreakScope](https://github.com/bluelaserpointer/BreakScope)
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/0b5ea627-4eea-4d2e-a72e-65f37d9716f4
 
-## ゲーム説明
+### ゲーム説明
 
 ２D潜入シューティングゲームです。
 
@@ -18,7 +32,7 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/0b5ea627-4e
 
 このゲームにはステージエディターとゲームデータコンフィグが付属しており、ステージ編集並びにユニットや武器、エフェクトの新規追加がテキストファイルの編集から出来ます。
 
-## 制作経緯
+### 制作経緯
 
 Javaの勉強をより楽しくするために、学んだものを次々とこのゲームの作成に活かしました。コーディングは一人で行いましたが、友人からゲーム内容の編集に加わりたい要望があったため、コーディングが出来ない人でも動かせるステージエディターとコンフィグシステムを作り、一部のステージを友人らの協力から頂きました。
 
@@ -26,12 +40,12 @@ Javaの勉強をより楽しくするために、学んだものを次々とこ�
 
 登場する画像の大半はパワーポイントから出力しているものです。
 
-# [NA Project](https://github.com/bluelaserpointer/NA)
+## [NA Project](https://github.com/bluelaserpointer/NA)
 
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/bc9dc2c0-7f49-40f8-af74-bc5dc3e2c8d0
 
-## ゲーム説明
+### ゲーム説明
 
 BreakScopeから発展させようとした製作中のゲームです（現在更新なし）。
 
@@ -39,7 +53,7 @@ BreakScopeから発展させようとした製作中のゲームです（現在�
 
 このシステム自体は出来ていますが、これ以外に実装する予定であったものが山ほどあるので（信頼度、弾薬クラフト、部位破壊、タレント、スキルツリー）、計画停止になりました。
 
-## 制作経緯
+### 制作経緯
 
 BreakScopeをベースに、Javaで一人でコーディングしました。
 
@@ -47,11 +61,11 @@ BreakScopeをベースに、Javaで一人でコーディングしました。
 
 この頃ゲームエンジンを自作しようとしていて、以降のJavaゲーム作成に使われました。
 
-# [Sirius Dark Planet](https://github.com/bluelaserpointer/SiriusDarkPlanet)
+## [Sirius Dark Planet](https://github.com/bluelaserpointer/SiriusDarkPlanet)
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/fa399f0a-22e5-4350-b057-5764fa91ea37
 
-## ゲーム説明
+### ゲーム説明
 
 ２Dフライトシューティング、味方基地より先に全ての敵基地を殲滅するとクリア。
 
@@ -69,7 +83,7 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/fa399f0a-22
 
 陸軍や基地より補給を受け、爆撃機の援護をして、敵基地を破壊を補佐すると勝ちやすいです。
 
-## 制作経緯
+### 制作経緯
 
 最後にJavaで製作したゲームで、一人で全ての設計とコーディングをしました。
 
@@ -77,13 +91,13 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/fa399f0a-22
 
 この頃に至るまでゲームそのもののブラシュアップが下手で、移動速度が速すぎたり（ブレーキを押しながらが前提）、画面が狭すぎたりと問題が多く残っています。
 
-# [逃「声」（とうせい）](https://github.com/bluelaserpointer/SoundWaveGame)
+## [逃「声」（とうせい）](https://github.com/bluelaserpointer/SoundWaveGame)
 
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/44839813-3b85-4e7d-8fef-322366054911
 
 
-## ゲーム説明
+### ゲーム説明
 
 視界が真っ暗な中、声の波紋を頼りに地形を把握し、脱出口を探すゲームです。
 
@@ -93,7 +107,7 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/44839813-3b
 
 まだ十分な内容が出来ておらず、階段下のトイレに入ればゴールです。
 
-## 制作経緯
+### 制作経緯
 
 Unityかつチーム制作において、初めて個人的に面白い題材に手を出せた作品です。『Stifled』及び『Dark Echo』が参考になっています。
 
@@ -101,11 +115,11 @@ Unityかつチーム制作において、初めて個人的に面白い題材に
 
 実質プランナーと自分の二人でしか動いていないため、ステージ自体の内容はあまり多く作れませんでした。
 
-# [化物召喚（化け物召喚）](https://github.com/bluelaserpointer/ChemicalSummon_RG2)
+## [化物召喚（化け物召喚）](https://github.com/bluelaserpointer/ChemicalSummon_RG2)
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/2ff1f944-12ab-4772-8da1-f28351ae01ae
 
-## ゲーム説明
+### ゲーム説明
 
 カード化された化学物質の妖精を使って、化学反応を用いながらバトルするカードバトルゲームです。
 
@@ -117,7 +131,7 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/2ff1f944-12
 
 少しバグが多くみられるので、まだ修正中です。
 
-## 制作経緯
+### 制作経緯
 
 大学主催の起業コンテストにてゲームプロジェクトで応募し、５人で１年間より制作しました。
 
@@ -127,11 +141,11 @@ Unity及びコーディングの作業は一人で行いました。この頃、
 
 将来的に価値があれば再開する可能性が高いです。
 
-# [製作中宇宙フライトシューティング](https://github.com/bluelaserpointer/SpaceRTSConcept2023_3_27)
+## [製作中宇宙フライトシューティング](https://github.com/bluelaserpointer/SpaceRTSConcept2023_3_27)
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/b9fe8193-3663-4801-97b5-685fc0957717
 
-## ゲーム説明
+### ゲーム説明
 
 様々な機体を操縦し、自軍の勝利を導くリアルタイムタクティクスを目指しているゲームです。
 
@@ -139,7 +153,7 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/b9fe8193-36
 
 難易度は高く、NPCとの協力を主に置いており、単機で突っ込むとすぐにやられてしまいます。
 
-## 制作経緯
+### 制作経緯
 
 個人で進めているフライトシューティングNPCの研究及び、Blenderモデリング練習、そしてシェーダーの勉強を兼ねているプロジェクトです。
 
