@@ -153,6 +153,13 @@ https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/b9fe8193-36
 
 https://github.com/bluelaserpointer/bluelaserpointer/assets/39490836/5206cda8-105e-48ac-a82b-f8ccbd42c4a1
 
+## [ステルス３Dシューティングゲーム](https://github.com/bluelaserpointer/BreakScopeReturn)
+
+https://github.com/bluelaserpointer/BreakScopeReturn/assets/39490836/5ed81401-1e66-436b-86d9-f2dad30b1c56
+
+大学に入りUnityに慣れてくるにつれ、中学時代に作ったJavaの２Dシューティング「BreakScope」に、跳弾で曲がり角の向こうの敵を一方的に攻撃するシステムが人気だったことを思い出し、それを３Dでやれないか考えた末、「カーブミラーのようなものを設置するスキル」を作って、この鏡で直接視界が通らない場所の敵の位置の確認と、弾が鏡で跳ね返ることで、一方的な射撃を特徴とするステルスゲームというアイデアが浮かびました。
+そのアイデアを元に、Unityのシェーダーを中心とした様々な機能の勉強と実践を行い、試験的なDEMOを作りました。
+
 ---
 
 他にも何作品かありますが、順次追加していく予定です。
